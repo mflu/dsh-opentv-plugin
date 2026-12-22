@@ -1,0 +1,4 @@
+- insert:
+    - id: opentv-studio
+      name: opentv-dsh
+      config: {}
